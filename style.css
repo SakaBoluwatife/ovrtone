@@ -153,6 +153,7 @@
   /* What's new + features */
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .spec { padding: 22px; }
+  .spec .pic { display: block; width: 100%; height: auto; margin: -6px 0 16px; border-radius: 3px; box-shadow: 0 10px 22px rgba(0,0,0,.5); cursor: zoom-in; }
   .spec .n { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; color: var(--amber); }
   .spec h3 { margin: 6px 0 8px; font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.02; text-transform: uppercase; }
   .spec p { margin: 0; color: var(--muted); font-size: 14px; }
