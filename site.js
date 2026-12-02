@@ -7,8 +7,8 @@ const SOURCE_EMAIL = 'damnmulla@gmail.com';
 const INSTALLER_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.4.1/Ovrtone-1.4.1-setup.exe';
 const MAC_READY = false;         // true once Ovrtone-1.2.1-mac.dmg is on the v1.2.1 GitHub release
 const MAC_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.2.1/Ovrtone-1.2.1-mac.dmg';
-const UPDATE_READY = true;       // true once Ovrtone-update-1.4.4.0.exe is on the v1.4.4 GitHub release
-const UPDATE_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.4.4/Ovrtone-update-1.4.4.0.exe';
+const UPDATE_READY = true;       // true once Ovrtone-update-1.4.5.0.exe is on the v1.4.5 GitHub release
+const UPDATE_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.4.5/Ovrtone-update-1.4.5.0.exe';
 
 // Highlight the menu tab of the page we are on.
 (() => {
@@ -57,7 +57,7 @@ const req = document.getElementById('request-source');
 if (req) {
   req.href = 'mailto:' + SOURCE_EMAIL +
     '?subject=' + encodeURIComponent('Ovrtone source code request') +
-    '&body=' + encodeURIComponent('Hi, I would like the source code for Ovrtone.\n\nVersion I downloaded: 1.4.4\n\nThanks!');
+    '&body=' + encodeURIComponent('Hi, I would like the source code for Ovrtone.\n\nVersion I downloaded: 1.4.5\n\nThanks!');
 }
 
 // Screenshots on the features page open full size.
