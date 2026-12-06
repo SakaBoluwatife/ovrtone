@@ -4,11 +4,11 @@
 const INSTALLER_READY = true;   // true once Ovrtone-1.4.1-setup.exe is on the v1.4.1 GitHub release
 const VIDEOS_READY = false;      // true once the Raylight MP4s are in the media folder
 const SOURCE_EMAIL = 'damnmulla@gmail.com';
-const INSTALLER_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.4.1/Ovrtone-1.4.1-setup.exe';
-const MAC_READY = false;         // true once Ovrtone-1.2.1-mac.dmg is on the v1.2.1 GitHub release
-const MAC_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.2.1/Ovrtone-1.2.1-mac.dmg';
-const UPDATE_READY = true;       // true once Ovrtone-update-1.4.5.0.exe is on the v1.4.5 GitHub release
-const UPDATE_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v1.4.5/Ovrtone-update-1.4.5.0.exe';
+const INSTALLER_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v2.0.1/Ovrtone-2.0.0-setup.exe';
+const MAC_READY = true;          // Ovrtone-2.0.1-mac.dmg is on the v2.0.1 GitHub release
+const MAC_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v2.0.1/Ovrtone-2.0.1-mac.dmg';
+const UPDATE_READY = true;       // true once Ovrtone-update-2.0.1.0.exe is on the v2.0.1 GitHub release
+const UPDATE_URL = 'https://github.com/SakaBoluwatife/ovrtone/releases/download/v2.0.1/Ovrtone-update-2.0.1.0.exe';
 
 // Highlight the menu tab of the page we are on.
 (() => {
